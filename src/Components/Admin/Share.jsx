@@ -17,6 +17,7 @@ Maha suci Allah yang telah menjadikan segala sesuatu lebih indah dan sempurna.
 
 Dengan segala kerendahan hati, izinkan kami mengundang Bapak/Ibu/Saudara/i *${name}* untuk dapat menghadiri acara pernikahan kami. 
 
+*Ayu Salimah Aminy & Aditia Maulidan*
 Berikut tautan undangan pernikahan kami:
 ${invitationLink}
 
@@ -27,6 +28,10 @@ Merupakan suatu kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir
 Kami yang berbahagia,
 
 *Sally & Adit*
+
+*Note:*
+
+*Pastikan perangkat Anda terhubung dengan jaringan internet yang stabil dan memiliki sinyal yang kuat agar undangan dapat dibuka dengan lancar.*
 
 Terima kasih atas perhatian dan doa restunya.
 
