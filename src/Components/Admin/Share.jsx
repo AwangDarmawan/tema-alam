@@ -3,9 +3,8 @@ export const encodeForShare = (text) => encodeURIComponent(text);
 
 // generate link undangan
 export const generateInvitationLink = (name) =>
-  // name ? `https://alpi-ndah-nikahflix.vercel.app/${name.toLowerCase()}` : "";
-     name
-  ? `sally-adit.vercel.app/${encodeURIComponent(name)}`
+
+     name ? `sally-adit.vercel.app/${encodeURIComponent(name)}`
   : "";
 
 // generate teks undangan lengkap
