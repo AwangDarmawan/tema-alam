@@ -1,0 +1,20 @@
+/* 2. Register LeBorn Demo */
+@font-face {
+  font-family: "LeBorn Demo";
+  src: url("/src/assets/Font/LeBorn Demo.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TheSignate";
+  src: url("/src/assets/Font/TheSignateFree.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 3. Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
