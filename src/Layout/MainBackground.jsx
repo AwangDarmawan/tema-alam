@@ -1,4 +1,5 @@
 
+import backgroundVideo from "../../assets/Img/Vdsally.mp4";
 
 const MainBackground = () => {
   return (
@@ -6,7 +7,7 @@ const MainBackground = () => {
 
       {/* Main Background Video */}
       <video
-        src="/src/assets/Img/Vdsally.mp4"
+        src={backgroundVideo}
         autoPlay
         muted
         defaultMuted
@@ -28,4 +29,3 @@ const MainBackground = () => {
 };
 
 export default MainBackground;
-
