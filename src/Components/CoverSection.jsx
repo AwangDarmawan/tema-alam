@@ -21,7 +21,7 @@ const CoverSection = ({ isOpen, onOpen }) => {
     >
       {/* Background */}
       <img
-        src="/src/assets/Img/sally1.jpeg"
+        src="/src/assets/Img/sally1.webp"
         alt="Prewedding Sally dan Adit"
         className="absolute inset-0 h-full w-full object-cover object-center"
       />

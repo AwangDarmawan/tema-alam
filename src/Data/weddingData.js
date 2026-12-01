@@ -2,9 +2,9 @@ const weddingData = {
   backgroundImage: "/images/event-background.jpg",
 
   gallery: {
-    main: "/src/assets/Img/sally1.jpeg",
-    left: "/src/assets/Img/sally8.jpeg",
-    right: "/src/assets/Img/sally9.jpeg",
+    main: "/src/assets/Img/sally1.webp",
+    left: "/src/assets/Img/sally8.webp",
+    right: "/src/assets/Img/sally9.webp",
   },
 
   // Format ISO 8601 dengan zona waktu WITA

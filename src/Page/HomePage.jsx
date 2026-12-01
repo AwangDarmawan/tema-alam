@@ -20,6 +20,7 @@ import invitationData from "../Data/invitationData";
 import weddingData from "../Data/weddingData";
 
 import Lagu from "../assets/Img/raim.mp3";
+import LoveStory from "../Components/Story/LoveStory";
 
 function HomePage() {
   const [open, setOpen] = useState(false);
@@ -78,6 +79,7 @@ function HomePage() {
 
         <Gallery />
 
+        <LoveStory/>
         <GiftSection />
 
         <Wishes />
