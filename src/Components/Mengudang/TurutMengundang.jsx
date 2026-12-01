@@ -7,6 +7,7 @@ const femaleGuests = [
 const maleGuests = [
   "Septian Bahtiyar (Kakak Pertama)",
   "Fadli Muhamad Buchory, S.H. (Kakak Kedua)",
+  "Ibu yusnaeni (kakak)",
   "Ratna Sumirah (Bibi)",
 ];
 
