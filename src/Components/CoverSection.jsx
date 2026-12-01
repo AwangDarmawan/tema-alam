@@ -1,13 +1,11 @@
 
 import { Mail } from "lucide-react";
 import { useParams } from "react-router-dom";
+import coverImage from "../assets/Img/sally1.webp";
 
 const CoverSection = ({ isOpen, onOpen }) => {
-   const { nama } = useParams();
+  const { nama } = useParams();
 
-  const handleOpen = () => {
-    onOpen();
-  };
   return (
     <section
       className={`
@@ -21,8 +19,10 @@ const CoverSection = ({ isOpen, onOpen }) => {
     >
       {/* Background */}
       <img
-        src="/src/assets/Img/sally1.webp"
+        src={coverImage}
         alt="Prewedding Sally dan Adit"
+        fetchPriority="high"
+        decoding="async"
         className="absolute inset-0 h-full w-full object-cover object-center"
       />
 
@@ -49,13 +49,15 @@ const CoverSection = ({ isOpen, onOpen }) => {
           {/* Guest Information */}
           <div className="mt-5 flex flex-col items-center">
             <div className="mt-1 inline-block rounded-lg border border-white/20 bg-white/10 px-4 py-1 backdrop-blur-md">
-            <p className="font-roboto text-sm font-normal italic tracking-wide xs:text-sm xe:text-base sm:text-base md:text-lg">
-              Kepada Yth.
-            </p>
 
-            <p className="mt-1 font-roboto text-base font-semibold tracking-wide xs:text-base xe:text-lg sm:text-lg md:text-xl">
-               {nama}
-            </p>
+              <p className="font-roboto text-sm font-normal italic tracking-wide xs:text-sm xe:text-base sm:text-base md:text-lg">
+                Kepada Yth.
+              </p>
+
+              <p className="mt-1 font-roboto text-base font-semibold tracking-wide xs:text-base xe:text-lg sm:text-lg md:text-xl">
+                {nama}
+              </p>
+
             </div>
 
             {/* Open Invitation Button */}
@@ -72,6 +74,7 @@ const CoverSection = ({ isOpen, onOpen }) => {
               />
               Buka Undangan
             </button>
+
           </div>
         </div>
       </div>
