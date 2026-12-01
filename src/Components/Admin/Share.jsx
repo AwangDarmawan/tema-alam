@@ -1,22 +1,28 @@
-// encode teks agar aman di URL
+
+// Encode teks agar aman di URL
 export const encodeForShare = (text) => encodeURIComponent(text);
 
-// generate link undangan
-export const generateInvitationLink = (name) =>
+// Generate link undangan
+export const generateInvitationLink = (name) => {
+  if (!name?.trim()) return "";
 
-     name ? `sally-adit.vercel.app/${encodeURIComponent(name)}`
-  : "";
+  const guestName = encodeURIComponent(name.trim());
 
-// generate teks undangan lengkap
-export const generateShareText = (name, invitationLink) =>
-  name
-    ? `*Assalamu’alaikum Warrahmatullahi Wabarakatuh*
+  return `https://sally-adit.vercel.app/${guestName}`;
+};
+
+// Generate teks undangan lengkap
+export const generateShareText = (name, invitationLink) => {
+  if (!name?.trim() || !invitationLink) return "";
+
+  return `*Assalamu’alaikum Warrahmatullahi Wabarakatuh*
 
 Maha suci Allah yang telah menjadikan segala sesuatu lebih indah dan sempurna.
 
-Dengan segala kerendahan hati, izinkan kami mengundang Bapak/Ibu/Saudara/i *${name}* untuk dapat menghadiri acara pernikahan kami. 
+Dengan segala kerendahan hati, izinkan kami mengundang Bapak/Ibu/Saudara/i *${name.trim()}* untuk dapat menghadiri acara pernikahan kami.
 
 *Ayu Salimah Aminy & Aditia Maulidan*
+
 Berikut tautan undangan pernikahan kami:
 ${invitationLink}
 
@@ -32,7 +38,9 @@ Kami yang berbahagia,
 
 *Pastikan perangkat Anda terhubung dengan jaringan internet yang stabil dan memiliki sinyal yang kuat agar undangan dapat dibuka dengan lancar.*
 
+*Untuk tampilan terbaik sesuai desain aslinya, silakan buka undangan melalui Safari atau Google Chrome menggunakan mode terang (Light Mode), bukan mode gelap (Dark Mode).*
+
 Terima kasih atas perhatian dan doa restunya.
 
-*Wassalamu’alaikum Warrahmatullahi Wabarakatuh*`
-    : "";
+*Wassalamu’alaikum Warrahmatullahi Wabarakatuh*`;
+};
