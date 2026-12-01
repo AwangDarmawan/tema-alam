@@ -1,3 +1,4 @@
+
 import InstagramIcon from "./InstagramIcon";
 
 const CoupleCard = ({ person, title }) => {
@@ -13,12 +14,15 @@ const CoupleCard = ({ person, title }) => {
 
       {/* Profile Photo */}
       <figure className="w-[75%] max-w-[250px] xs:w-[70%] xe:w-[65%] sm:w-[55%] sm:max-w-[270px]">
-        <div className="aspect-[3/4] overflow-hidden shadow-xl">
+        <div className="aspect-[3/4] overflow-hidden shadow-xl bg-black/10">
           <img
             src={person.image}
             alt={`Foto ${person.name}`}
             loading="lazy"
             decoding="async"
+            onError={(e) => {
+              console.error("Gagal memuat foto:", person.image);
+            }}
             className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-105"
           />
         </div>

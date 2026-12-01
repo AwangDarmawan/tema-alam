@@ -1,8 +1,11 @@
+import brideImage from "../assets/Img/sally.webp";
+import groomImage from "../assets/Img/adit.webp";
+
 const invitationData = {
   bride: {
     name: "Ayu Salimah Aminy (Sally)",
     birthOrder: "Putri Kedua dari",
-    image: "/src/assets/Img/sally.webp",
+    image: brideImage,
     parents: "Bapak Ahmad jaelani & Ibu Yaya mariyamah",
     instagram: "https://www.instagram.com/ayuslmh02",
   },
@@ -10,7 +13,7 @@ const invitationData = {
   groom: {
     name: "Aditia maulidan ( Adit ) ",
     birthOrder: "Putra ketiga dari",
-    image: "/src/assets/Img/adit.webp",
+    image: groomImage,
     parents: "Bapak Ayi nana sumarna & Ibu Iis juariah ",
     instagram: "https://www.instagram.com/adtyamauldn",
   },
