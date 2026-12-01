@@ -5,7 +5,7 @@ export const encodeForShare = (text) => encodeURIComponent(text);
 export const generateInvitationLink = (name) =>
   // name ? `https://alpi-ndah-nikahflix.vercel.app/${name.toLowerCase()}` : "";
      name
-  ? `https://best-seller3.vercel.app/${encodeURIComponent(name)}`
+  ? `sally-adit.vercel.app/${encodeURIComponent(name)}`
   : "";
 
 // generate teks undangan lengkap
